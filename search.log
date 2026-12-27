@@ -1,0 +1,12 @@
+Search summary 2026-12-27 (nice -n 10, shared CPU ~1.5 cores)
+Method: rdfs.c randomized DFS with restarts; candidates ordered by
+|b_k/cap_k - (0.70+0.015k)| + noise; caps floor(V k^2).
+SAT V=13/10 n=30: seed 42, budget 200000 nodes/restart, noise 0.05,
+restart 1, nodes 142912 -> witness.txt (max ratio exactly 13/10, k=20,30).
+Heuristic failures (NOT exclusions): V=129/100, 32/25, 127/100, 495/392,
+257/200, 259/200, 1169/900, 1299/1000, multiple seeds/params, ~45-70 s
+each, no SAT found. Exact DFS UNSAT below 13/10 was not completed:
+control n=29 V=101/80 (DerFredy UNSAT, 341M nodes in their engine)
+reached only ~12.5M nodes in 77 s in our C DFS under CPU sharing;
+exact rho_30 (292 candidate fractions in interval) remains open.
+Annealing from witness (18.9M iterations) found no dup-free improvement.

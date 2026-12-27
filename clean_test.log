@@ -1,0 +1,8 @@
+marks=31 differences=465 distinct max_ratio=13/10 at k=30
+second_distinct_max=247/192 candidates_in_interval=292
+negative controls PASS; DerFredy rho_29 witness rechecked (435 diffs, max 495/392)
+ALL CHECKS PASS
+alt_verify: 496 pairwise sums distinct; 10*b_k<=13*k^2 all k; tight k=20,30
+ALT PASS
+search code compiles (rdfs.c); witness search is stochastic/heuristic, see search.log
+ALL CHECKS PASS
